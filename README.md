@@ -1,13 +1,11 @@
 
 
 # 嘉豪.Skill
-<div align="center">
 
-![嘉豪.Skill](jiahao.png)
+<img src="jiahao.png" alt="嘉豪.Skill" width="420" style="text-align:center;" />
 **中文网络梗「嘉豪体」仿写助手：对照、堆叠、收尾「就很……你们懂吧？」——仅供娱乐玩梗，不对应任何真实人设背书。**
 
 [效果示例](#效果示例) · [安装](#安装) · [规则与禁区](#规则与禁区) · [仓库结构](#仓库结构)
-
 ---
 
 ## 这是什么
